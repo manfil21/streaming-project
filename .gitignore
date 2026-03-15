@@ -1,0 +1,6 @@
+out/
+videos/
+*.log
+*.log.*
+*.lck
+keystore.jks
